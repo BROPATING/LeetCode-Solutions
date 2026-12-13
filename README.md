@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/BROPATING/LeetCode-Solutions/tree/master/0056-merge-intervals) |
 | [0139-word-break](https://github.com/BROPATING/LeetCode-Solutions/tree/master/0139-word-break) |
 | [0300-longest-increasing-subsequence](https://github.com/BROPATING/LeetCode-Solutions/tree/master/0300-longest-increasing-subsequence) |
+| [0611-valid-triangle-number](https://github.com/BROPATING/LeetCode-Solutions/tree/master/0611-valid-triangle-number) |
 | [0624-maximum-distance-in-arrays](https://github.com/BROPATING/LeetCode-Solutions/tree/master/0624-maximum-distance-in-arrays) |
 | [0695-max-area-of-island](https://github.com/BROPATING/LeetCode-Solutions/tree/master/0695-max-area-of-island) |
 | [1014-best-sightseeing-pair](https://github.com/BROPATING/LeetCode-Solutions/tree/master/1014-best-sightseeing-pair) |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/BROPATING/LeetCode-Solutions/tree/master/0300-longest-increasing-subsequence) |
+| [0611-valid-triangle-number](https://github.com/BROPATING/LeetCode-Solutions/tree/master/0611-valid-triangle-number) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
@@ -70,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0409-longest-palindrome](https://github.com/BROPATING/LeetCode-Solutions/tree/master/0409-longest-palindrome) |
+| [0611-valid-triangle-number](https://github.com/BROPATING/LeetCode-Solutions/tree/master/0611-valid-triangle-number) |
 | [0624-maximum-distance-in-arrays](https://github.com/BROPATING/LeetCode-Solutions/tree/master/0624-maximum-distance-in-arrays) |
 | [0678-valid-parenthesis-string](https://github.com/BROPATING/LeetCode-Solutions/tree/master/0678-valid-parenthesis-string) |
 | [1262-greatest-sum-divisible-by-three](https://github.com/BROPATING/LeetCode-Solutions/tree/master/1262-greatest-sum-divisible-by-three) |
@@ -107,9 +110,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0056-merge-intervals](https://github.com/BROPATING/LeetCode-Solutions/tree/master/0056-merge-intervals) |
 | [0242-valid-anagram](https://github.com/BROPATING/LeetCode-Solutions/tree/master/0242-valid-anagram) |
+| [0611-valid-triangle-number](https://github.com/BROPATING/LeetCode-Solutions/tree/master/0611-valid-triangle-number) |
 | [1262-greatest-sum-divisible-by-three](https://github.com/BROPATING/LeetCode-Solutions/tree/master/1262-greatest-sum-divisible-by-three) |
 ## Quicksort
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/BROPATING/LeetCode-Solutions/tree/master/0056-merge-intervals) |
+## Two Pointers
+|  |
+| ------- |
+| [0611-valid-triangle-number](https://github.com/BROPATING/LeetCode-Solutions/tree/master/0611-valid-triangle-number) |
 <!---LeetCode Topics End-->
