@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0611-valid-triangle-number](https://github.com/BROPATING/LeetCode-Solutions/tree/master/0611-valid-triangle-number) |
 | [0624-maximum-distance-in-arrays](https://github.com/BROPATING/LeetCode-Solutions/tree/master/0624-maximum-distance-in-arrays) |
 | [0695-max-area-of-island](https://github.com/BROPATING/LeetCode-Solutions/tree/master/0695-max-area-of-island) |
+| [0713-subarray-product-less-than-k](https://github.com/BROPATING/LeetCode-Solutions/tree/master/0713-subarray-product-less-than-k) |
 | [1014-best-sightseeing-pair](https://github.com/BROPATING/LeetCode-Solutions/tree/master/1014-best-sightseeing-pair) |
 | [1262-greatest-sum-divisible-by-three](https://github.com/BROPATING/LeetCode-Solutions/tree/master/1262-greatest-sum-divisible-by-three) |
 ## Hash Table
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/BROPATING/LeetCode-Solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0611-valid-triangle-number](https://github.com/BROPATING/LeetCode-Solutions/tree/master/0611-valid-triangle-number) |
+| [0713-subarray-product-less-than-k](https://github.com/BROPATING/LeetCode-Solutions/tree/master/0713-subarray-product-less-than-k) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
@@ -123,4 +125,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0018-4sum](https://github.com/BROPATING/LeetCode-Solutions/tree/master/0018-4sum) |
 | [0611-valid-triangle-number](https://github.com/BROPATING/LeetCode-Solutions/tree/master/0611-valid-triangle-number) |
+## Sliding Window
+|  |
+| ------- |
+| [0713-subarray-product-less-than-k](https://github.com/BROPATING/LeetCode-Solutions/tree/master/0713-subarray-product-less-than-k) |
+## Prefix Sum
+|  |
+| ------- |
+| [0713-subarray-product-less-than-k](https://github.com/BROPATING/LeetCode-Solutions/tree/master/0713-subarray-product-less-than-k) |
 <!---LeetCode Topics End-->
